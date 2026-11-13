@@ -1,0 +1,20 @@
+{
+  "name": "tiora",
+  "displayName": "Tiora",
+  "version": "1.1.0",
+  "description": "Connect Claude to your Tiora QA workspace. List and search tests, create cases and runs, record results and file defects through remote MCP.",
+  "author": {
+    "name": "Tiora",
+    "email": "info@tiora.cz",
+    "url": "https://www.tiora.cz"
+  },
+  "homepage": "https://www.tiora.cz/docs/mcp",
+  "repository": "https://github.com/lukas-vit/tiora-claude-plugin",
+  "license": "MIT",
+  "documentationUrl": "https://www.tiora.cz/docs/mcp",
+  "supportUrl": "https://www.tiora.cz/en/support",
+  "privacyPolicyUrl": "https://www.tiora.cz/en/privacy",
+  "termsOfServiceUrl": "https://www.tiora.cz/en/terms",
+  "icon": "./assets/icon.png",
+  "keywords":["qa", "testing", "test-management", "defects", "mcp"]
+}

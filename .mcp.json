@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tiora": {
+      "type": "http",
+      "url": "https://www.tiora.cz/mcp"
+    }
+  }
+}
