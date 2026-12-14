@@ -1,10 +1,10 @@
 # Tiora plugin for Claude
 
-Plugin packaging for [Tiora](https://www.tiora.cz) QA test management. It connects Claude to the hosted Tiora MCP server at `https://www.tiora.cz/mcp` and adds a `get-started` skill that explains the core workflow.
+Plugin packaging for [Tiora](https://www.tiora.cz/en) QA test management. It connects Claude to the hosted Tiora MCP server at `https://www.tiora.cz/mcp` and adds a `get-started` skill that explains the core workflow.
 
 This repository holds connector packaging only (manifest, MCP config, skill and assets). The Tiora application itself is proprietary.
 
-Docs: [https://www.tiora.cz/docs/mcp](https://www.tiora.cz/docs/mcp)
+Docs: [https://www.tiora.cz/en/docs/mcp](https://www.tiora.cz/en/docs/mcp)
 
 ## What you can do
 
