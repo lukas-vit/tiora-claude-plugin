@@ -1,8 +1,8 @@
 {
   "name": "tiora",
   "displayName": "Tiora",
-  "version": "1.1.1",
-  "description": "Connect Claude to your Tiora QA workspace. List and search tests, create cases and runs, record results and file defects through remote MCP.",
+  "version": "1.4.0",
+  "description": "Connect Claude to your Tiora QA workspace for UX/UI checks, Sanity and regression. Write UI checks, run them in your browser, record results with screenshots, ask a person to review and file defects through remote MCP.",
   "author": {
     "name": "Tiora",
     "email": "info@tiora.cz",
@@ -15,6 +15,5 @@
   "supportUrl": "https://www.tiora.cz/en/support",
   "privacyPolicyUrl": "https://www.tiora.cz/en/privacy",
   "termsOfServiceUrl": "https://www.tiora.cz/en/terms",
-  "icon": "./assets/icon.png",
   "keywords": ["qa", "testing", "test-management", "defects", "mcp"]
 }
