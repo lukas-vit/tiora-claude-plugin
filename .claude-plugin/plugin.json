@@ -1,7 +1,7 @@
 {
   "name": "tiora",
   "displayName": "Tiora",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "Connect Claude to your Tiora QA workspace for UX/UI checks, Sanity and regression. Write UI checks, run them in your browser, record results with screenshots and file defects through remote MCP.",
   "author": {
     "name": "Tiora",
@@ -15,6 +15,5 @@
   "supportUrl": "https://www.tiora.cz/en/support",
   "privacyPolicyUrl": "https://www.tiora.cz/en/privacy",
   "termsOfServiceUrl": "https://www.tiora.cz/en/terms",
-  "icon": "./assets/icon.png",
   "keywords": ["qa", "testing", "test-management", "defects", "mcp"]
 }
